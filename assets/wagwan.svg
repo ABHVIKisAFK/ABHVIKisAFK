@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img" aria-labelledby="title desc">
+<title id="title">Wagwan animated profile artwork</title>
+<desc id="desc">A dark animated blue and red abstract scene with drifting rings, glowing particles, moving waves and an equalizer.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#071A2F"><animate attributeName="stop-color" values="#071A2F;#102642;#071A2F" dur="9s" repeatCount="indefinite"/></stop>
+    <stop offset=".52" stop-color="#13253A"><animate attributeName="stop-color" values="#13253A;#30182B;#13253A" dur="9s" repeatCount="indefinite"/></stop>
+    <stop offset="1" stop-color="#160F20"><animate attributeName="stop-color" values="#160F20;#071A2F;#160F20" dur="9s" repeatCount="indefinite"/></stop>
+  </linearGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+    <stop stop-color="#6CABDD" stop-opacity="0"><animate attributeName="offset" values="-.5;1.2" dur="5s" repeatCount="indefinite"/></stop>
+    <stop offset=".5" stop-color="#B9E2FF" stop-opacity=".9"><animate attributeName="offset" values="0;1.7" dur="5s" repeatCount="indefinite"/></stop>
+    <stop offset="1" stop-color="#DC0000" stop-opacity="0"><animate attributeName="offset" values=".5;2.2" dur="5s" repeatCount="indefinite"/></stop>
+  </linearGradient>
+  <radialGradient id="glow"><stop stop-color="#6CABDD" stop-opacity=".34"/><stop offset="1" stop-color="#6CABDD" stop-opacity="0"/></radialGradient>
+  <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1000" height="420" rx="28" fill="url(#bg)"/>
+<ellipse cx="210" cy="90" rx="230" ry="150" fill="#6CABDD" opacity=".12" filter="url(#blur)"><animate attributeName="cx" values="210;330;210" dur="11s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="820" cy="330" rx="240" ry="160" fill="#DC0000" opacity=".12" filter="url(#blur)"><animate attributeName="cx" values="820;700;820" dur="12s" repeatCount="indefinite"/></ellipse>
+<g fill="none" stroke-width="1.5" opacity=".55">
+  <circle cx="500" cy="205" r="120" stroke="#6CABDD" stroke-dasharray="4 12"><animateTransform attributeName="transform" type="rotate" from="0 500 205" to="360 500 205" dur="32s" repeatCount="indefinite"/></circle>
+  <circle cx="500" cy="205" r="165" stroke="#DC0000" stroke-dasharray="2 16"><animateTransform attributeName="transform" type="rotate" from="360 500 205" to="0 500 205" dur="38s" repeatCount="indefinite"/></circle>
+  <circle cx="500" cy="205" r="205" stroke="#6CABDD" stroke-dasharray="1 22" opacity=".5"><animateTransform attributeName="transform" type="rotate" from="0 500 205" to="360 500 205" dur="50s" repeatCount="indefinite"/></circle>
+</g>
+<g fill="#6CABDD">
+  <circle cx="170" cy="115" r="3"><animate attributeName="cy" values="115;90;115" dur="4s" repeatCount="indefinite"/></circle>
+  <circle cx="810" cy="90" r="4"><animate attributeName="cy" values="90;125;90" dur="5s" repeatCount="indefinite"/></circle>
+  <circle cx="860" cy="290" r="3"><animate attributeName="cx" values="860;830;860" dur="3.5s" repeatCount="indefinite"/></circle>
+  <circle cx="240" cy="330" r="4"><animate attributeName="cy" values="330;300;330" dur="4.5s" repeatCount="indefinite"/></circle>
+</g>
+<g fill="#DC0000">
+  <circle cx="300" cy="80" r="3"><animate attributeName="r" values="2;5;2" dur="3s" repeatCount="indefinite"/></circle>
+  <circle cx="730" cy="350" r="4"><animate attributeName="r" values="3;6;3" dur="4s" repeatCount="indefinite"/></circle>
+</g>
+<path d="M0 320 Q125 275 250 320 T500 320 T750 320 T1000 320 V420 H0Z" fill="#6CABDD" opacity=".08">
+  <animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0 320 Q125 275 250 320 T500 320 T750 320 T1000 320 V420 H0Z;M0 320 Q125 350 250 320 T500 320 T750 320 T1000 320 V420 H0Z;M0 320 Q125 275 250 320 T500 320 T750 320 T1000 320 V420 H0Z"/>
+</path>
+<text x="500" y="210" text-anchor="middle" font-family="Montserrat,Arial,sans-serif" font-size="88" font-weight="800" letter-spacing="5" fill="#F4F8FC">WAGWAN</text>
+<text x="500" y="250" text-anchor="middle" font-family="Montserrat,Arial,sans-serif" font-size="15" letter-spacing="7" fill="#B7C8D8">YOU GOOD?</text>
+<rect x="235" y="278" width="530" height="2" rx="1" fill="#29445C"/>
+<rect x="235" y="278" width="530" height="2" rx="1" fill="url(#shine)"/>
+<g transform="translate(445 310)" fill="#6CABDD">
+  <rect x="0" y="16" width="8" height="16" rx="4"><animate attributeName="height" values="16;34;16" dur=".9s" repeatCount="indefinite"/><animate attributeName="y" values="16;-2;16" dur=".9s" repeatCount="indefinite"/></rect>
+  <rect x="18" y="8" width="8" height="24" rx="4"><animate attributeName="height" values="24;10;24" dur="1.1s" repeatCount="indefinite"/><animate attributeName="y" values="8;22;8" dur="1.1s" repeatCount="indefinite"/></rect>
+  <rect x="36" y="0" width="8" height="32" rx="4"><animate attributeName="height" values="32;14;32" dur=".8s" repeatCount="indefinite"/><animate attributeName="y" values="0;18;0" dur=".8s" repeatCount="indefinite"/></rect>
+  <rect x="54" y="10" width="8" height="22" rx="4"><animate attributeName="height" values="22;34;22" dur="1s" repeatCount="indefinite"/><animate attributeName="y" values="10;-2;10" dur="1s" repeatCount="indefinite"/></rect>
+  <rect x="72" y="18" width="8" height="14" rx="4"><animate attributeName="height" values="14;26;14" dur="1.2s" repeatCount="indefinite"/><animate attributeName="y" values="18;6;18" dur="1.2s" repeatCount="indefinite"/></rect>
+</g>
+</svg>
