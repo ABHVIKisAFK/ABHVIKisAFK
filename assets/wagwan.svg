@@ -24,15 +24,7 @@
 
 
 
-<g font-family="Arial Black,Arial,sans-serif" font-size="30" font-weight="900" letter-spacing="1.4" fill="#DDF4FF" stroke="#071727" stroke-width="1.2" paint-order="stroke" opacity=".94" pointer-events="none">
-  <animate attributeName="opacity" values=".62;1;.62" dur="2.8s" repeatCount="indefinite"/>
-  <text transform="translate(4 70) rotate(-32)">MANDEM<animateTransform attributeName="transform" type="translate" values="4 70;12 62;4 70" dur="4s" repeatCount="indefinite"/></text>
-  <text transform="translate(166 139) rotate(-32)" fill="#FFB2A4">MANDEM<animateTransform attributeName="transform" type="translate" values="166 139;174 131;166 139" dur="4.6s" repeatCount="indefinite"/></text>
-  <text transform="translate(330 70) rotate(-32)">MANDEM<animateTransform attributeName="transform" type="translate" values="330 70;338 62;330 70" dur="4.2s" repeatCount="indefinite"/></text>
-  <text transform="translate(494 139) rotate(-32)" fill="#FFB2A4">MANDEM<animateTransform attributeName="transform" type="translate" values="494 139;502 131;494 139" dur="4.8s" repeatCount="indefinite"/></text>
-  <text transform="translate(658 70) rotate(-32)">MANDEM<animateTransform attributeName="transform" type="translate" values="658 70;666 62;658 70" dur="3.8s" repeatCount="indefinite"/></text>
-  <text transform="translate(822 139) rotate(-32)" fill="#FFB2A4">MANDEM<animateTransform attributeName="transform" type="translate" values="822 139;830 131;822 139" dur="4.4s" repeatCount="indefinite"/></text>
-</g>
+
 <g fill="#D9F2FF" stroke="#071727" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" pointer-events="none" opacity=".95">
   <g transform="translate(68 18) rotate(-24) scale(.78)"><circle cx="0" cy="0" r="5"/><path d="M0 7 L0 24 M0 11 L-9 18 M0 11 L9 18 M0 24 L-8 35 M0 24 L8 35" fill="none" stroke-width="5"/></g>
   <g transform="translate(210 82) rotate(-24) scale(.72)"><circle cx="0" cy="0" r="5"/><path d="M0 7 L0 24 M0 11 L-9 18 M0 11 L9 18 M0 24 L-8 35 M0 24 L8 35" fill="none" stroke-width="5"/></g>
