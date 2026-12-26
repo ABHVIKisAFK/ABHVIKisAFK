@@ -20,7 +20,7 @@
 
 
 
-<g font-family="Arial Black,Arial,sans-serif" font-size="23" font-weight="900" letter-spacing="1.4" fill="#DDF4FF" stroke="#071727" stroke-width="2.5" paint-order="stroke" opacity=".94" pointer-events="none">
+<g font-family="Arial Black,Arial,sans-serif" font-size="96" font-weight="900" letter-spacing="1.4" fill="#DDF4FF" stroke="#071727" stroke-width="2.5" paint-order="stroke" opacity=".94" pointer-events="none">
   <animate attributeName="opacity" values=".62;1;.62" dur="2.8s" repeatCount="indefinite"/>
   <text transform="translate(4 70) rotate(-32)">MANDEM<animateTransform attributeName="transform" type="translate" values="4 70;12 62;4 70" dur="4s" repeatCount="indefinite"/></text>
   <text transform="translate(166 139) rotate(-32)" fill="#FFB2A4">MANDEM<animateTransform attributeName="transform" type="translate" values="166 139;174 131;166 139" dur="4.6s" repeatCount="indefinite"/></text>
