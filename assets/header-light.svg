@@ -1,12 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="title desc">
-<title id="title">Abhyudaya — student developer</title><desc id="desc">A relaxed developer dashboard header with Manchester City sky blue and Ferrari red accents.</desc>
-<rect width="1000" height="250" rx="22" fill="#f3f6fa"/>
-<path d="M0 0H1000V7H0Z" fill="#267bb6"/><path d="M0 243H1000V250H0Z" fill="#d91f2b"/>
-<g opacity=".12" stroke="#267bb6" stroke-width="1"><path d="M0 42H1000M0 84H1000M0 126H1000M0 168H1000M0 210H1000"/><path d="M80 0V250M160 0V250M240 0V250M320 0V250M400 0V250M480 0V250M560 0V250M640 0V250M720 0V250M800 0V250M880 0V250M960 0V250"/></g>
-<rect x="54" y="52" width="6" height="142" rx="3" fill="#267bb6"/><rect x="66" y="52" width="3" height="142" rx="1.5" fill="#d91f2b"/>
-<text x="92" y="83" fill="#627386" font-family="monospace" font-size="14" letter-spacing="3">HEY, I'M</text>
-<text x="90" y="139" fill="#14202c" font-family="monospace" font-size="48" font-weight="700">ABHYUDAYA</text>
-<text x="92" y="174" fill="#435365" font-family="monospace" font-size="18">student developer · vibecoder · builder</text>
-<text x="92" y="211" fill="#267bb6" font-family="monospace" font-size="13">ANDROID  /  AI TOOLS  /  AUTOMATION</text>
-<g transform="translate(790 63)"><rect width="154" height="124" rx="12" fill="#e7edf4" stroke="#c7d2df"/><circle cx="22" cy="22" r="5" fill="#267bb6"/><circle cx="40" cy="22" r="5" fill="#d91f2b"/><circle cx="58" cy="22" r="5" fill="#8494a6"/><text x="18" y="57" fill="#627386" font-family="monospace" font-size="10">CURRENT MODE</text><text x="18" y="82" fill="#14202c" font-family="monospace" font-size="15">BUILD / TEST</text><path d="M18 99H130" stroke="#c7d2df"/><path d="M18 99H87" stroke="#267bb6" stroke-width="3"/></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="t"><title id="t">Abhyudaya</title><rect width="1000" height="250" rx="22" fill="#f5faff"/><path d="M0 0H1000V7H0Z" fill="#6CABDD"/><path d="M0 243H1000V250H0Z" fill="#DC0000"/><g opacity=".12" stroke="#347eaf"><path d="M0 50H1000M0 100H1000M0 150H1000M0 200H1000"/><path d="M100 0V250M200 0V250M300 0V250M400 0V250M500 0V250M600 0V250M700 0V250M800 0V250M900 0V250"/></g><text x="72" y="105" fill="#172b3a" font-family="Montserrat,Arial,sans-serif" font-size="56" font-weight="700">ABHYUDAYA</text><text x="76" y="151" fill="#347eaf" font-family="Montserrat,Arial,sans-serif" font-size="20">just here messing around</text><circle cx="850" cy="118" r="48" fill="none" stroke="#DC0000" stroke-width="5"/><circle cx="850" cy="118" r="34" fill="none" stroke="#6CABDD" stroke-width="5"/></svg>
