@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150" role="img" aria-labelledby="title desc">
+<title id="title">WAGWAN</title>
+<desc id="desc">One oversized, stretched WAGWAN banner.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#071727"/><stop offset=".55" stop-color="#101D30"/><stop offset="1" stop-color="#1B1421"/>
+  </linearGradient>
+  <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
+    <stop stop-color="#55C7FF"/><stop offset=".48" stop-color="#F4F8FC"/><stop offset="1" stop-color="#FF4B32"/>
+    <animate attributeName="x1" values="0;1;0" dur="12s" repeatCount="indefinite"/>
+  </linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#8AB8D8" stroke-opacity=".055"/></pattern>
+
+  <filter id="glow" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<rect width="1000" height="150" rx="20" fill="url(#bg)"/>
+<rect width="1000" height="150" rx="20" fill="url(#grid)"/>
+<g fill="none" stroke-width="4" stroke-linecap="round" opacity=".98" pointer-events="none">
+  <line x1="34" y1="14" x2="34" y2="136" stroke="#55C7FF"/>
+  <line x1="966" y1="14" x2="966" y2="136" stroke="#FF4B32"/>
+</g>
+<text x="500" y="111" text-anchor="middle" textLength="950" lengthAdjust="spacingAndGlyphs" font-family="Arial Black,Arial,sans-serif" font-size="112" font-weight="900" letter-spacing="-3" fill="url(#ink)" opacity=".28" filter="url(#glow)">WAGWAN</text>
+<text x="500" y="111" text-anchor="middle" textLength="950" lengthAdjust="spacingAndGlyphs" font-family="Arial Black,Arial,sans-serif" font-size="112" font-weight="900" letter-spacing="-3" fill="url(#ink)">WAGWAN</text>
+
+
+
+
+<g fill="#D9F2FF" stroke="#071727" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" pointer-events="none" opacity=".95">
+  <g transform="translate(68 18) rotate(-24) scale(.78)"><circle cx="0" cy="0" r="5"/><path d="M0 7 L0 24 M0 11 L-9 18 M0 11 L9 18 M0 24 L-8 35 M0 24 L8 35" fill="none" stroke-width="5"/></g>
+  <g transform="translate(210 82) rotate(-24) scale(.72)"><circle cx="0" cy="0" r="5"/><path d="M0 7 L0 24 M0 11 L-9 18 M0 11 L9 18 M0 24 L-8 35 M0 24 L8 35" fill="none" stroke-width="5"/></g>
+  <g transform="translate(350 18) rotate(-24) scale(.78)"><circle cx="0" cy="0" r="5"/><path d="M0 7 L0 24 M0 11 L-9 18 M0 11 L9 18 M0 24 L-8 35 M0 24 L8 35" fill="none" stroke-width="5"/></g>
+  <g transform="translate(492 82) rotate(-24) scale(.72)"><circle cx="0" cy="0" r="5"/><path d="M0 7 L0 24 M0 11 L-9 18 M0 11 L9 18 M0 24 L-8 35 M0 24 L8 35" fill="none" stroke-width="5"/></g>
+  <g transform="translate(634 18) rotate(-24) scale(.78)"><circle cx="0" cy="0" r="5"/><path d="M0 7 L0 24 M0 11 L-9 18 M0 11 L9 18 M0 24 L-8 35 M0 24 L8 35" fill="none" stroke-width="5"/></g>
+  <g transform="translate(776 82) rotate(-24) scale(.72)"><circle cx="0" cy="0" r="5"/><path d="M0 7 L0 24 M0 11 L-9 18 M0 11 L9 18 M0 24 L-8 35 M0 24 L8 35" fill="none" stroke-width="5"/></g>
+  <g transform="translate(918 18) rotate(-24) scale(.78)"><circle cx="0" cy="0" r="5"/><path d="M0 7 L0 24 M0 11 L-9 18 M0 11 L9 18 M0 24 L-8 35 M0 24 L8 35" fill="none" stroke-width="5"/></g>
+</g>
+<rect x="0" y="0" width="1000" height="3" fill="url(#ink)"><animate attributeName="opacity" values=".45;1;.45" dur="3s" repeatCount="indefinite"/></rect>
+<rect x="1" y="1" width="998" height="148" rx="19" fill="none" stroke="#54718A" stroke-opacity=".3"/>
+</svg>
