@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190" role="img" aria-labelledby="t d">
+<title id="t">MANDEM animated banner</title>
+<desc id="d">A separate animated dark banner with blue and red neon edges and MANDEM lettering.</desc>
+<defs>
+  <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#091827"/><stop offset=".55" stop-color="#142238"/><stop offset="1" stop-color="#24151f"/></linearGradient>
+  <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#55c7ff"/><stop offset=".5" stop-color="#d9f5ff"/><stop offset="1" stop-color="#ff2800"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="8"/></filter>
+  <pattern id="grid2" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#9bc8e8" stroke-opacity=".07"/></pattern>
+</defs>
+<rect width="1000" height="190" rx="22" fill="url(#bg2)"/>
+<rect width="1000" height="190" rx="22" fill="url(#grid2)"/>
+<circle cx="130" cy="95" r="90" fill="#55c7ff" opacity=".09"><animate attributeName="cx" values="130;300;130" dur="9s" repeatCount="indefinite"/></circle>
+<circle cx="870" cy="95" r="100" fill="#ff2800" opacity=".09"><animate attributeName="cx" values="870;700;870" dur="10s" repeatCount="indefinite"/></circle>
+<rect x="2" y="2" width="996" height="186" rx="21" fill="none" stroke="url(#neon)" stroke-width="2" opacity=".8"/>
+<rect x="2" y="2" width="996" height="186" rx="21" fill="none" stroke="url(#neon)" stroke-width="5" opacity=".35" filter="url(#glow)"/>
+<path d="M35 145 C220 95 330 180 500 130 S790 100 965 145" fill="none" stroke="#55c7ff" stroke-opacity=".3" stroke-width="1.5" stroke-dasharray="4 12"><animate attributeName="stroke-dashoffset" values="0;-128" dur="7s" repeatCount="indefinite"/></path>
+<path d="M35 155 C220 105 330 190 500 140 S790 110 965 155" fill="none" stroke="#ff2800" stroke-opacity=".22" stroke-width="1.5" stroke-dasharray="2 15"><animate attributeName="stroke-dashoffset" values="0;140" dur="9s" repeatCount="indefinite"/></path>
+<text x="500" y="119" text-anchor="middle" fill="#f4f8fc" font-family="Arial,sans-serif" font-size="76" font-weight="900" letter-spacing="13">MANDEM</text>
+<path d="M300 145H700" stroke="url(#neon)" stroke-width="2" stroke-linecap="round" opacity=".8"><animate attributeName="x1" values="300;420;300" dur="5s" repeatCount="indefinite"/><animate attributeName="x2" values="700;580;700" dur="5s" repeatCount="indefinite"/></path>
+<circle cx="80" cy="55" r="2.5" fill="#55c7ff"><animate attributeName="opacity" values=".2;1;.2" dur="2.8s" repeatCount="indefinite"/></circle>
+<circle cx="920" cy="135" r="2.5" fill="#ff2800"><animate attributeName="opacity" values=".2;1;.2" dur="3.2s" repeatCount="indefinite"/></circle>
+</svg>
