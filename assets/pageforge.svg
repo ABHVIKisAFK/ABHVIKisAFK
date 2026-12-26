@@ -1,1 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="205" viewBox="0 0 1000 205" role="img" aria-labelledby="t d"><title id="t">PageForge</title><desc id="d">PageForge Android document capture, OCR and PDF toolkit, styled in orange to match the app.</desc><rect width="1000" height="205" rx="8" fill="#17120F"/><rect x="0" y="0" width="7" height="205" fill="#FF7A1A"/><rect x="7" y="0" width="4" height="205" fill="#FFB15C"/><g transform="translate(54 34)"><rect x="0" y="0" width="98" height="132" rx="9" fill="#24170F" stroke="#FF8A32" stroke-width="2"/><path d="M20 30h58M20 46h58M20 62h44M20 94h58M20 110h38" stroke="#FFB15C" stroke-width="4" stroke-linecap="round"/><path d="M-8 75h114" stroke="#FF7A1A" stroke-width="3"/></g><text x="205" y="61" fill="#FF9A45" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="3">ANDROID PROJECT</text><text x="205" y="111" fill="#FFF3E8" font-family="Arial,sans-serif" font-size="39" font-weight="700">PageForge</text><text x="205" y="148" fill="#D8C4B4" font-family="Arial,sans-serif" font-size="19">Document capture · OCR · PDF tools</text><text x="205" y="179" fill="#FF9A45" font-family="Arial,sans-serif" font-size="15">built to make document work easier</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-labelledby="t d">
+<title id="t">PageForge Android app</title>
+<desc id="d">PageForge, an Android app for capturing documents, OCR, rebuilding readable files and PDF tools.</desc>
+<style>
+@font-face{font-family:Switzer;src:url('../Switzer-Black.otf') format('opentype');font-weight:900}
+text{font-family:Switzer,Arial,sans-serif}
+</style>
+<rect width="1000" height="220" rx="12" fill="#17120F"/>
+<rect width="7" height="220" rx="3" fill="#FF7A1A"/>
+<rect x="7" width="3" height="220" fill="#FFB15C"/>
+<g transform="translate(54 40)">
+<rect width="104" height="140" rx="13" fill="#24170F" stroke="#FF8A32" stroke-width="2"/>
+<path d="M22 32h60M22 50h60M22 68h46M22 100h60M22 118h40" stroke="#FFB15C" stroke-width="4" stroke-linecap="round"/>
+<path d="M-8 82h120" stroke="#FF7A1A" stroke-width="3"/>
+</g>
+<text x="205" y="64" fill="#FF9A45" font-size="14" font-weight="900" letter-spacing="3">AN ANDROID APP</text>
+<text x="205" y="119" fill="#FFF3E8" font-size="43" font-weight="900">PageForge</text>
+<text x="205" y="158" fill="#D8C4B4" font-size="19">Capture · OCR · rebuild · PDF</text>
+<text x="205" y="190" fill="#FF9A45" font-size="15">made by me</text>
+<path d="M850 0V220" stroke="#FF7A1A" stroke-opacity=".18"/>
+<circle cx="900" cy="44" r="4" fill="#FF9A45"/>
+<circle cx="930" cy="75" r="2" fill="#FFB15C"/>
+<circle cx="875" cy="110" r="3" fill="#FF7A1A"/>
+</svg>
