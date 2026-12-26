@@ -12,7 +12,7 @@
 
 ## a little about me
 
-Just figuring things out. I enjoy making things, experimenting with ideas, and learning how stuff works along the way. No big plan. Just seeing where curiosity goes.
+Just figuring things out. I enjoy making things, experimenting with ideas, and learning how stuff works along the way. Currently building [PageForge](https://github.com/ABHVIKisAFK/PageForge), an Android document capture, OCR and PDF toolkit.
 
 <div align="center">
 
