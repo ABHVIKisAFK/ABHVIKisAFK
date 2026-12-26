@@ -19,6 +19,12 @@
 <text x="500" y="111" text-anchor="middle" textLength="950" lengthAdjust="spacingAndGlyphs" font-family="Arial Black,Arial,sans-serif" font-size="112" font-weight="900" letter-spacing="-3" fill="url(#ink)">WAGWAN</text>
 
 
+<g font-family="Arial Black,Arial,sans-serif" font-size="19" font-weight="900" letter-spacing="1.5" fill="#EAF7FF" stroke="#071727" stroke-width="3" paint-order="stroke" opacity=".92" pointer-events="none">
+  <text transform="translate(92 91) rotate(-24)">MANDEM</text>
+  <text transform="translate(318 53) rotate(-24)" fill="#FFB2A4">MANDEM</text>
+  <text transform="translate(548 91) rotate(-24)">MANDEM</text>
+  <text transform="translate(772 53) rotate(-24)" fill="#FFB2A4">MANDEM</text>
+</g>
 <g fill="#D9F2FF" stroke="#071727" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" pointer-events="none" opacity=".95">
   <g transform="translate(68 18) rotate(-24) scale(.78)"><circle cx="0" cy="0" r="5"/><path d="M0 7 L0 24 M0 11 L-9 18 M0 11 L9 18 M0 24 L-8 35 M0 24 L8 35" fill="none" stroke-width="5"/></g>
   <g transform="translate(210 82) rotate(-24) scale(.72)"><circle cx="0" cy="0" r="5"/><path d="M0 7 L0 24 M0 11 L-9 18 M0 11 L9 18 M0 24 L-8 35 M0 24 L8 35" fill="none" stroke-width="5"/></g>
