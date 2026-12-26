@@ -1,0 +1,74 @@
+name: Convert WAGWAN lettering to SVG paths
+
+on:
+  push:
+    paths:
+      - ".github/workflows/convert-wagwan-font.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Convert embedded Switzer Black glyphs to vector paths
+        run: |
+          python -m pip install fonttools
+          python - <<'PY'
+          import base64
+          import re
+          from pathlib import Path
+          from io import BytesIO
+          from fontTools.ttLib import TTFont
+          from fontTools.pens.svgPathPen import SVGPathPen
+          from fontTools.pens.transformPen import TransformPen
+
+          svg_path = Path("assets/wagwan.svg")
+          svg = svg_path.read_text()
+          match = re.search(r"base64,([A-Za-z0-9+/=\\s]+)\\s*\\) format\\('opentype'\\)", svg)
+          if not match:
+              raise SystemExit("Embedded Switzer font data not found")
+          font_data = base64.b64decode(re.sub(r"\\s+", "", match.group(1)))
+          font = TTFont(BytesIO(font_data))
+          cmap = font.getBestCmap()
+          glyph_set = font.getGlyphSet()
+          metrics = font["hmtx"].metrics
+          units = font["head"].unitsPerEm
+          size = 88
+          scale = size / units
+          text = "WAGWAN"
+          spacing = 5
+          advances = [metrics[cmap[ord(ch)]][0] for ch in text]
+          total = sum(advances) * scale + spacing * (len(text) - 1)
+          cursor = (1000 - total) / 2
+          paths = []
+          for ch, advance in zip(text, advances):
+              glyph_name = cmap[ord(ch)]
+              pen = SVGPathPen(glyph_set)
+              transformed = TransformPen(pen, (scale, 0, 0, -scale, cursor, 210))
+              glyph_set[glyph_name].draw(transformed)
+              d = pen.getCommands()
+              if d:
+                  paths.append(f'<path d="{d}"/>')
+              cursor += advance * scale + spacing
+          vector_group = '<g id="wagwan-title" fill="#F4F8FC" aria-label="WAGWAN">' + "".join(paths) + '</g>'
+          svg, count = re.subn(r'<text x="500" y="210"[^>]*>WAGWAN</text>', vector_group, svg, count=1)
+          if count != 1:
+              raise SystemExit("Could not locate the WAGWAN title element")
+          svg = re.sub(r'<style>@font-face.*?</style>', '', svg, count=1, flags=re.S)
+          svg = re.sub(r'font-family="Switzer,Arial,sans-serif" font-size="15"', 'font-family="Arial,sans-serif" font-size="15"', svg, count=1)
+          svg_path.write_text(svg)
+          print(f"Converted WAGWAN into {len(paths)} vector glyph paths using embedded Switzer Black.")
+          PY
+      - name: Commit converted artwork
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/wagwan.svg
+          git commit -m "Convert WAGWAN lettering to Switzer Black vector paths"
+          git push
