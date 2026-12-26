@@ -1,100 +1,99 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <img src="assets/header-light.svg" alt="Abhyudaya — student developer" width="100%">
-  </picture>
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="#about">01 · about</a> &nbsp; / &nbsp;
-  <a href="#focus">02 · focus</a> &nbsp; / &nbsp;
-  <a href="#now">03 · now</a> &nbsp; / &nbsp;
-  <a href="#toolbox">04 · toolbox</a> &nbsp; / &nbsp;
-  <a href="#activity">05 · activity</a> &nbsp; / &nbsp;
-  <a href="#projects">06 · projects</a> &nbsp; / &nbsp;
-  <a href="#connect">07 · connect</a>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,35:7C3AED,70:FF3D81,100:FF4B2B&height=230&section=header&text=ABHYUDAYA&fontSize=62&fontColor=ffffff&fontAlignY=38&animation=twinkling" width="100%" alt="Animated colourful Abhyudaya header">
 
-## 01 / About
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2600&pause=850&color=00D4FF&center=true&vCenter=true&width=720&lines=student+developer+%2F+vibecoder;building+PageForge+%26+NEXUS;android+%2B+AI+%2B+automation;turning+random+ideas+into+real+projects" alt="Animated typing introduction">
+</a>
 
-I'm Abhyudaya, a student developer who likes turning ideas into working software. Most of my time goes into Android projects, AI-powered tools and practical automation.
+<br>
 
-I’m more of a build-it, test-it, improve-it person than a framework collector. I care about making things useful, keeping the rough edges under control and learning by shipping.
+<a href="https://github.com/ABHVIKisAFK"><img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="https://github.com/ABHVIKisAFK/PageForge"><img src="https://img.shields.io/badge/PageForge-00B8D9?style=for-the-badge&logo=android&logoColor=white"></a>
+<img src="https://img.shields.io/badge/VIBECODER-7C3AED?style=for-the-badge&logo=visualstudiocode&logoColor=white">
+<img src="https://img.shields.io/badge/MAN_CITY-6CABDD?style=for-the-badge&logo=football&logoColor=white">
+<img src="https://img.shields.io/badge/SCUDERIA-FERRARI-DC0000?style=for-the-badge&logo=ferrari&logoColor=white">
 
-## 02 / Focus
-
-| Area | What I work on |
-|:--|:--|
-| **Android development** | Useful mobile tools and document workflows |
-| **AI integrations** | Connecting models and vision APIs to real apps |
-| **Automation** | Small tools that make repetitive tasks easier |
-| **Python on Android** | Terminal-based utilities and assistant workflows |
-
-## 03 / Currently
-
-<details>
-  <summary><strong>Currently exploring</strong> · tap to expand</summary>
-
-  - Building more reliable AI-assisted workflows.
-  - Improving Android app architecture and release processes.
-  - Making local and API-powered document processing work together cleanly.
-</details>
-
-<details>
-  <summary><strong>Building now</strong> · tap to expand</summary>
-
-  - **PageForge** — continuing work on the Android document workspace, including capture, OCR, PDF reconstruction and AI Reader.
-  - **NEXUS** — a private Python assistant for Termux with research, file and Android utility workflows.
-</details>
-
-## 04 / Toolbox
-
-<p>
-  <img alt="Python" src="https://img.shields.io/badge/Python-1b2633?style=flat-square&logo=python&logoColor=6caddf">
-  <img alt="Android" src="https://img.shields.io/badge/Android-1b2633?style=flat-square&logo=android&logoColor=6caddf">
-  <img alt="Termux" src="https://img.shields.io/badge/Termux-1b2633?style=flat-square&logo=gnometerminal&logoColor=6caddf">
-  <img alt="Google ML Kit" src="https://img.shields.io/badge/ML_Kit-1b2633?style=flat-square&logo=google&logoColor=6caddf">
-  <img alt="Gemini" src="https://img.shields.io/badge/Gemini_API-1b2633?style=flat-square&logo=googlegemini&logoColor=6caddf">
-  <img alt="Groq" src="https://img.shields.io/badge/Groq_API-1b2633?style=flat-square&logo=groq&logoColor=6caddf">
-  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-1b2633?style=flat-square&logo=githubactions&logoColor=6caddf">
-</p>
-
-<sub>Kept intentionally short: tools shown here are based on the projects and workflows documented in my repositories.</sub>
-
-## 05 / GitHub activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ABHVIKisAFK&show_icons=true&hide_border=true&bg_color=00000000&title_color=6caddf&icon_color=e32636&text_color=8b9aab&include_all_commits=true" alt="GitHub stats for ABHVIKisAFK" height="160">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ABHVIKisAFK&layout=compact&hide_border=true&bg_color=00000000&title_color=6caddf&text_color=8b9aab" alt="Most used languages" height="160">
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ABHVIKisAFK&days=180&bg_color=00000000&color=8b9aab&line=6caddf&point=e32636&area=true&hide_border=true" alt="GitHub contribution activity over the last six months" width="100%">
-</p>
-
-## 06 / Featured projects
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg">
-    <img src="assets/projects-light.svg" alt="Featured projects: PageForge and NEXUS" width="100%">
-  </picture>
-</p>
-
-<p align="center">
-  <a href="https://github.com/ABHVIKisAFK/PageForge"><strong>Open PageForge repository ↗</strong></a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/ABHVIKisAFK/PageForge/releases"><strong>Get the releases ↗</strong></a>
-</p>
-
-## 07 / Connect
-
-<p>
-  <a href="https://github.com/ABHVIKisAFK"><img alt="GitHub profile" src="https://img.shields.io/badge/GitHub-ABHVIKisAFK-1b2633?style=flat-square&logo=github&logoColor=white"></a>
-</p>
+</div>
 
 ---
 
-<p align="center">
-  <sub>Sky blue on the build. Racing red on the details. Still figuring things out, one project at a time.</sub>
-</p>
+## <img src="https://img.shields.io/badge/01-ABOUT-00D4FF?style=flat-square">  A bit about me
+
+I'm **Abhyudaya**, a student developer who likes turning random ideas into working software. Most of my time goes into Android projects, AI-powered tools and practical automation.
+
+Not here to collect frameworks. I like building, testing, breaking things, fixing them and shipping something useful.
+
+## <img src="https://img.shields.io/badge/02-FOCUS-7C3AED?style=flat-square">  What I'm into
+
+<div align="center">
+
+| <img src="https://img.shields.io/badge/ANDROID-00B8D9?style=for-the-badge&logo=android&logoColor=white"> | <img src="https://img.shields.io/badge/AI-7C3AED?style=for-the-badge&logo=googlegemini&logoColor=white"> | <img src="https://img.shields.io/badge/AUTOMATION-FF3D81?style=for-the-badge&logo=githubactions&logoColor=white"> | <img src="https://img.shields.io/badge/PYTHON-FFD43B?style=for-the-badge&logo=python&logoColor=222"> |
+|:--:|:--:|:--:|:--:|
+| Mobile apps | Model integrations | Useful workflows | Termux tools |
+
+</div>
+
+## <img src="https://img.shields.io/badge/03-NOW-B2F7EF?style=flat-square">  Currently building
+
+<details>
+<summary><b>PageForge</b> · Android document workspace</summary>
+<br>
+Capture pages, run OCR, rebuild PDFs and work with documents through an AI Reader.
+<br><br>
+<a href="https://github.com/ABHVIKisAFK/PageForge">Repository</a> · <a href="https://github.com/ABHVIKisAFK/PageForge/releases">Releases</a>
+</details>
+
+<details>
+<summary><b>NEXUS</b> · private Python / Termux assistant</summary>
+<br>
+A personal Android terminal assistant for research, files and device workflows. This repository is private.
+</details>
+
+## <img src="https://img.shields.io/badge/04-TOOLBOX-FF3D81?style=flat-square">  Tech I work with
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,androidstudio,github,git,linux,vscode&theme=dark" alt="Python, Android Studio, GitHub, Git, Linux and VS Code icons">
+
+<br><br>
+
+<img src="https://img.shields.io/badge/ML_Kit-4285F4?style=for-the-badge&logo=google&logoColor=white">
+<img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white">
+<img src="https://img.shields.io/badge/Groq_API-F55036?style=for-the-badge&logo=groq&logoColor=white">
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white">
+
+</div>
+
+## <img src="https://img.shields.io/badge/05-ACTIVITY-FFB000?style=flat-square">  GitHub stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ABHVIKisAFK&show_icons=true&hide_border=true&rank_icon=github&theme=radical&bg_color=0D1117&title_color=00D4FF&icon_color=FF3D81&text_color=E6EDF3" alt="GitHub stats">
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ABHVIKisAFK&layout=compact&hide_border=true&theme=radical&bg_color=0D1117&title_color=7C3AED&text_color=E6EDF3" alt="Top languages">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ABHVIKisAFK&bg_color=0D1117&color=E6EDF3&line=00D4FF&point=FF3D81&area=true&hide_border=true&custom_title=Contribution%20wave" width="98%" alt="GitHub contribution activity">
+
+</div>
+
+## <img src="https://img.shields.io/badge/06-PROJECTS-FF4B2B?style=flat-square">  Featured builds
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg">
+    <img src="assets/projects-light.svg" alt="PageForge and NEXUS project cards" width="100%">
+  </picture>
+  <br>
+  <a href="https://github.com/ABHVIKisAFK/PageForge"><img src="https://img.shields.io/badge/EXPLORE_PAGEFORGE-00B8D9?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://github.com/ABHVIKisAFK/PageForge/releases"><img src="https://img.shields.io/badge/DOWNLOAD_RELEASES-FF3D81?style=for-the-badge&logo=android&logoColor=white"></a>
+</div>
+
+## <img src="https://img.shields.io/badge/07-CONNECT-00D4FF?style=flat-square">  Find me
+
+<div align="center">
+  <a href="https://github.com/ABHVIKisAFK"><img src="https://img.shields.io/badge/FOLLOW_ON_GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+  <br><br>
+  <sub>Sky blue energy. Ferrari red pace. Purple when the code gets weird.</sub>
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF4B2B,50:FF3D81,100:7C3AED&height=120&section=footer&animation=twinkling" width="100%" alt="Animated gradient footer">
