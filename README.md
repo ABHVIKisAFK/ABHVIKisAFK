@@ -1,28 +1,32 @@
 <div align="center">
 
-<img src="assets/wagwan.svg" width="100%" alt="Animated Wagwan artwork">
+<img src="assets/wagwan.svg" width="100%" alt="Animated Wagwan profile intro">
 
-<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=700&size=20&duration=1900&pause=650&color=55C7FF&center=true&vCenter=true&width=620&height=48&lines=wagwan.;you+good%3F;welcome+to+my+corner+of+GitHub." alt="Animated greeting">
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=17&duration=2100&pause=650&color=55C7FF&center=true&vCenter=true&width=650&height=42&lines=wagwan.;you+good%3F;welcome+to+my+corner+of+GitHub." alt="Animated greeting">
 
 <img src="https://komarev.com/ghpvc/?username=ABHVIKisAFK&style=flat-square&color=55C7FF&label=PROFILE+VIEWS" alt="Profile views">
 
-<img src="assets/divider.svg" width="92%" alt="Blue to red gradient divider">
+<img src="assets/divider.svg" width="96%" alt="Animated blue to red divider">
 
 </div>
-
-## a little about me
-
-Just figuring things out. I enjoy making things, experimenting with ideas, and learning how stuff works along the way. Currently building [PageForge](https://github.com/ABHVIKisAFK/PageForge), an Android document capture, OCR and PDF toolkit.
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=17&duration=2600&pause=900&color=FF2800&center=true&vCenter=true&width=620&height=38&lines=a+little+curious.;always+trying+something+new.;one+thing+at+a+time." alt="Animated bio tagline">
+<img src="assets/about.svg" width="100%" alt="Animated about me panel">
 
-<img src="assets/divider.svg" width="92%" alt="Blue to red gradient divider">
+<img src="assets/divider.svg" width="96%" alt="Animated blue to red divider">
+
+<img src="assets/pageforge.svg" width="100%" alt="Animated PageForge project spotlight">
+
+<a href="https://github.com/ABHVIKisAFK/PageForge">explore PageForge</a>
+
+<img src="assets/divider.svg" width="96%" alt="Animated blue to red divider">
+
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=700&size=19&duration=2300&pause=700&color=FF6545&center=true&vCenter=true&width=650&height=42&lines=building+things.;learning+as+I+go.;always+experimenting." alt="Animated build and learn tagline">
 
 </div>
 
-## GitHub stats
+## <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=700&size=20&duration=2600&pause=900&color=55C7FF&width=280&height=35&lines=GitHub+activity;the+numbers+bit" alt="Animated GitHub activity heading">
 
 <div align="center">
 
@@ -33,10 +37,8 @@ Just figuring things out. I enjoy making things, experimenting with ideas, and l
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=ABHVIKisAFK&bg_color=0D1117&color=E6EDF3&line=55C7FF&point=FF2800&area=true&hide_border=true&custom_title=recent%20activity" width="98%" alt="GitHub activity graph">
 
-<img src="assets/divider.svg" width="92%" alt="Blue to red gradient divider">
+<img src="assets/divider.svg" width="96%" alt="Animated blue to red divider">
 
-</div>
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=16&duration=2500&pause=900&color=55C7FF&center=true&vCenter=true&width=600&height=36&lines=thanks+for+stopping+by.;see+you+around." alt="Animated sign off">
 
-<div align="center">
-  <sub>thanks for stopping by.</sub>
 </div>
