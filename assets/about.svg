@@ -1,30 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="title desc">
 <title id="title">A little about me</title>
-<desc id="desc">A dark rounded profile card with animated blue and red accent lines and a softly moving orbit.</desc>
+<desc id="desc">A large animated profile bio card with bold readable text, drifting rings and glowing blue and red accents.</desc>
 <defs>
- <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101E30"/><stop offset="1" stop-color="#171827"/></linearGradient>
- <linearGradient id="edge"><stop stop-color="#6CABDD"/><stop offset=".5" stop-color="#A9D7F5"/><stop offset="1" stop-color="#DC0000"/></linearGradient>
- <filter id="soft"><feGaussianBlur stdDeviation="8"/></filter>
+ <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101E30"/><stop offset=".55" stop-color="#142238"/><stop offset="1" stop-color="#211725"/></linearGradient>
+ <linearGradient id="edge"><stop stop-color="#6CABDD"/><stop offset=".5" stop-color="#B9E2FF"/><stop offset="1" stop-color="#DC0000"/></linearGradient>
+ <filter id="soft"><feGaussianBlur stdDeviation="12"/></filter>
 </defs>
-<rect x="8" y="8" width="984" height="244" rx="24" fill="url(#panel)" stroke="#26394D" stroke-width="2"/>
-<rect x="8" y="8" width="984" height="3" rx="2" fill="url(#edge)">
- <animate attributeName="opacity" values=".45;1;.45" dur="3.5s" repeatCount="indefinite"/>
-</rect>
-<circle cx="865" cy="130" r="75" fill="none" stroke="#6CABDD" stroke-opacity=".17" stroke-width="2" stroke-dasharray="5 10">
- <animateTransform attributeName="transform" type="rotate" from="0 865 130" to="360 865 130" dur="22s" repeatCount="indefinite"/>
-</circle>
-<circle cx="865" cy="130" r="52" fill="none" stroke="#DC0000" stroke-opacity=".24" stroke-width="2" stroke-dasharray="2 8">
- <animateTransform attributeName="transform" type="rotate" from="360 865 130" to="0 865 130" dur="17s" repeatCount="indefinite"/>
-</circle>
-<circle cx="865" cy="130" r="12" fill="#6CABDD" opacity=".9" filter="url(#soft)"><animate attributeName="r" values="10;17;10" dur="3s" repeatCount="indefinite"/></circle>
-<circle cx="865" cy="130" r="5" fill="#D9EEFF"/>
-<circle cx="810" cy="84" r="4" fill="#DC0000"><animate attributeName="opacity" values=".3;1;.3" dur="2.4s" repeatCount="indefinite"/></circle>
-<circle cx="918" cy="169" r="3" fill="#6CABDD"><animate attributeName="opacity" values="1;.25;1" dur="2.8s" repeatCount="indefinite"/></circle>
-<text x="64" y="72" fill="#6CABDD" font-family="Montserrat,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="4">A LITTLE ABOUT ME</text>
-<text x="64" y="124" fill="#F3F6FA" font-family="Montserrat,Arial,sans-serif" font-size="29" font-weight="700">I'm Abhyudaya.</text>
-<text x="64" y="164" fill="#C3D0DD" font-family="Montserrat,Arial,sans-serif" font-size="19">I like building things, breaking them, and figuring out</text>
-<text x="64" y="193" fill="#C3D0DD" font-family="Montserrat,Arial,sans-serif" font-size="19">how they work. Mostly experimenting, learning as I go,</text>
-<text x="64" y="222" fill="#C3D0DD" font-family="Montserrat,Arial,sans-serif" font-size="19">and seeing what sticks.</text>
-<rect x="64" y="238" width="300" height="2" rx="1" fill="#26394D"/>
-<rect x="64" y="238" width="90" height="2" rx="1" fill="url(#edge)"><animate attributeName="x" values="64;274;64" dur="5s" repeatCount="indefinite"/></rect>
+<rect x="8" y="8" width="984" height="324" rx="28" fill="url(#panel)" stroke="#2B4058" stroke-width="2"/>
+<rect x="8" y="8" width="984" height="4" rx="2" fill="url(#edge)"><animate attributeName="opacity" values=".4;1;.4" dur="3s" repeatCount="indefinite"/></rect>
+<circle cx="850" cy="166" r="100" fill="none" stroke="#6CABDD" stroke-opacity=".22" stroke-width="2" stroke-dasharray="5 12"><animateTransform attributeName="transform" type="rotate" from="0 850 166" to="360 850 166" dur="24s" repeatCount="indefinite"/></circle>
+<circle cx="850" cy="166" r="72" fill="none" stroke="#DC0000" stroke-opacity=".3" stroke-width="2" stroke-dasharray="2 9"><animateTransform attributeName="transform" type="rotate" from="360 850 166" to="0 850 166" dur="18s" repeatCount="indefinite"/></circle>
+<circle cx="850" cy="166" r="18" fill="#6CABDD" opacity=".8" filter="url(#soft)"><animate attributeName="r" values="14;24;14" dur="3.2s" repeatCount="indefinite"/></circle>
+<circle cx="850" cy="166" r="7" fill="#E2F3FF"/>
+<circle cx="775" cy="94" r="5" fill="#DC0000"><animate attributeName="opacity" values=".25;1;.25" dur="2.6s" repeatCount="indefinite"/></circle>
+<circle cx="930" cy="235" r="4" fill="#6CABDD"><animate attributeName="opacity" values="1;.2;1" dur="2.1s" repeatCount="indefinite"/></circle>
+<text x="64" y="76" fill="#6CABDD" font-family="Montserrat,Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="5">A LITTLE ABOUT ME</text>
+<text x="64" y="142" fill="#F4F8FC" font-family="Montserrat,Arial,sans-serif" font-size="42" font-weight="800">Just figuring things out.</text>
+<text x="64" y="202" fill="#D3DFEA" font-family="Montserrat,Arial,sans-serif" font-size="27">I enjoy making things, experimenting with ideas,</text>
+<text x="64" y="244" fill="#D3DFEA" font-family="Montserrat,Arial,sans-serif" font-size="27">and learning how stuff works along the way.</text>
+<text x="64" y="286" fill="#D3DFEA" font-family="Montserrat,Arial,sans-serif" font-size="27">No big plan. Just seeing where curiosity goes.</text>
+<rect x="64" y="311" width="520" height="3" rx="1.5" fill="#26394D"/>
+<rect x="64" y="311" width="130" height="3" rx="1.5" fill="url(#edge)"><animate attributeName="x" values="64;454;64" dur="6s" repeatCount="indefinite"/></rect>
 </svg>
