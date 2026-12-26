@@ -1,41 +1,42 @@
 <table border="0" cellpadding="0" cellspacing="0">
 <tr>
-<td width="6" valign="top"><img src="assets/blue-strip.svg" width="6" height="1800" alt=""></td>
+<td width="6" valign="top"><img src="assets/blue-strip.svg" width="6" height="1500" alt=""></td>
 <td valign="top">
 
 <div align="center">
 
 <img src="assets/wagwan.svg" width="100%" alt="WAGWAN">
 
-<p>hey, welcome to my GitHub.</p>
-<p>i build Android apps, try ideas out and learn by making things.</p>
+<p>yo, welcome to my GitHub.</p>
+<p>i make apps, experiment with code and build random things.</p>
+
+<img src="assets/divider.svg" width="92%" alt="Animated blue and red divider">
 
 </div>
 
-## About
+## stuff i've made
 
-<img src="assets/about.svg" width="100%" alt="About me">
+<a href="https://github.com/ABHVIKisAFK/PageForge">
+  <img src="assets/pageforge.svg" width="100%" alt="PageForge Android app: document capture, OCR and PDF tools">
+</a>
 
-## What I'm working on
-
-<img src="assets/pageforge.svg" width="100%" alt="PageForge, an Android document and PDF app">
-
-[PageForge on GitHub](https://github.com/ABHVIKisAFK/PageForge)
-
-## GitHub activity
+<p align="center">
+  <a href="https://github.com/ABHVIKisAFK/PageForge">PageForge app and source</a>
+  ·
+  <a href="https://github.com/ABHVIKisAFK/PageForge/releases">get the app</a>
+</p>
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ABHVIKisAFK&show_icons=true&hide_border=true&rank_icon=github&bg_color=0D1117&title_color=55C7FF&icon_color=FF2800&text_color=E6EDF3&custom_title=GitHub%20stats" height="165" alt="GitHub stats">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ABHVIKisAFK&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF2800&text_color=E6EDF3" height="165" alt="Language stats">
+<img src="assets/divider.svg" width="92%" alt="Animated blue and red divider">
 
-<br><br>
+## GitHub activity
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=ABHVIKisAFK&bg_color=0D1117&color=E6EDF3&line=55C7FF&point=FF2800&area=true&hide_border=true&custom_title=recent%20activity" width="98%" alt="GitHub activity graph">
 
 </div>
 
 </td>
-<td width="6" valign="top"><img src="assets/red-strip.svg" width="6" height="1800" alt=""></td>
+<td width="6" valign="top"><img src="assets/red-strip.svg" width="6" height="1500" alt=""></td>
 </tr>
 </table>
