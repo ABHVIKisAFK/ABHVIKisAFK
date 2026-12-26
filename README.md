@@ -4,19 +4,15 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=700&size=20&duration=1900&pause=650&color=55C7FF&center=true&vCenter=true&width=620&height=48&lines=wagwan.;you+good%3F;welcome+to+my+corner+of+GitHub." alt="Animated greeting">
 
-<br>
-
 <img src="https://komarev.com/ghpvc/?username=ABHVIKisAFK&style=flat-square&color=55C7FF&label=PROFILE+VIEWS" alt="Profile views">
 
 </div>
 
 <br>
 
-<div align="center">
-  <img src="assets/about.svg" width="100%" alt="Animated short bio">
-</div>
+## a little about me
 
-<br>
+Just figuring things out. I enjoy making things, experimenting with ideas, and learning how stuff works along the way. No big plan. Just seeing where curiosity goes.
 
 <div align="center">
 
@@ -26,13 +22,9 @@
 
 <br>
 
-<div align="center">
-
----
+## GitHub stats
 
 <div align="center">
-
-### the GitHub corner
 
 <img src="https://github-readme-stats.vercel.app/api?username=ABHVIKisAFK&show_icons=true&hide_border=true&rank_icon=github&bg_color=0D1117&title_color=55C7FF&icon_color=FF2800&text_color=E6EDF3&custom_title=GitHub%20stats" height="165" alt="GitHub stats">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ABHVIKisAFK&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF2800&text_color=E6EDF3" height="165" alt="Language stats">
