@@ -24,6 +24,30 @@
 
 </div>
 
+<br>
+
+<div align="center">
+
+### premier league
+
+<a href="https://standingswidget.com/premier-league/">
+  <img src="https://img.shields.io/badge/OPEN_LIVE_PREMIER_LEAGUE_TABLE-6CABDD?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open live Premier League table">
+</a>
+
+<br><br>
+
+| Pos | Club | Pts |
+|:--:|:--|--:|
+| 1 | Arsenal | 37 |
+| 2 | Manchester City | 31 |
+| 3 | Brighton | 30 |
+| 4 | Liverpool | 29 |
+| 5 | Leeds United | 27 |
+
+<sub>Top five snapshot · 26 Dec 2026. The link above opens the live, updating table.</sub>
+
+</div>
+
 ---
 
 <div align="center">
