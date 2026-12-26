@@ -1,24 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-labelledby="t d">
-<title id="t">PageForge Android app</title>
-<desc id="d">PageForge, an Android app for capturing documents, OCR, rebuilding readable files and PDF tools.</desc>
-<style>
-@font-face{font-family:Switzer;src:url('../Switzer-Black.otf') format('opentype');font-weight:900}
-text{font-family:Switzer,Arial,sans-serif}
-</style>
-<rect width="1000" height="220" rx="12" fill="#17120F"/>
-<rect width="7" height="220" rx="3" fill="#FF7A1A"/>
-<rect x="7" width="3" height="220" fill="#FFB15C"/>
-<g transform="translate(54 40)">
-<rect width="104" height="140" rx="13" fill="#24170F" stroke="#FF8A32" stroke-width="2"/>
-<path d="M22 32h60M22 50h60M22 68h46M22 100h60M22 118h40" stroke="#FFB15C" stroke-width="4" stroke-linecap="round"/>
-<path d="M-8 82h120" stroke="#FF7A1A" stroke-width="3"/>
-</g>
-<text x="205" y="64" fill="#FF9A45" font-size="14" font-weight="900" letter-spacing="3">AN ANDROID APP</text>
-<text x="205" y="119" fill="#FFF3E8" font-size="43" font-weight="900">PageForge</text>
-<text x="205" y="158" fill="#D8C4B4" font-size="19">Capture · OCR · rebuild · PDF</text>
-<text x="205" y="190" fill="#FF9A45" font-size="15">made by me</text>
-<path d="M850 0V220" stroke="#FF7A1A" stroke-opacity=".18"/>
-<circle cx="900" cy="44" r="4" fill="#FF9A45"/>
-<circle cx="930" cy="75" r="2" fill="#FFB15C"/>
-<circle cx="875" cy="110" r="3" fill="#FF7A1A"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="t d">
+<title id="t">PageForge Android app</title><desc id="d">An orange and charcoal showcase for PageForge, an Android document app for capture, OCR, reconstruction and PDF tools.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#17120f"/><stop offset="1" stop-color="#2b170d"/></linearGradient><linearGradient id="orange"><stop stop-color="#ffb15c"/><stop offset="1" stop-color="#ff641e"/></linearGradient><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#ffb15c" stroke-opacity=".07"/></pattern></defs>
+<rect width="1200" height="330" rx="20" fill="url(#bg)"/><rect width="1200" height="330" rx="20" fill="url(#grid)"/><rect width="9" height="330" rx="4" fill="url(#orange)"/>
+<g transform="translate(70 40)"><rect x="0" y="0" width="176" height="250" rx="24" fill="#0d0c0b" stroke="#ff8a32" stroke-width="3"/><rect x="12" y="15" width="152" height="218" rx="14" fill="#25170f"/><rect x="26" y="35" width="124" height="9" rx="4" fill="#ff9a45"/><path d="M27 69h120M27 91h120M27 113h86M27 151h120M27 173h96" stroke="#d9a77f" stroke-width="5" stroke-linecap="round" opacity=".8"/><rect x="27" y="190" width="82" height="22" rx="7" fill="#ff7a1a"/><circle cx="88" cy="9" r="3" fill="#ffb15c"/></g>
+<text x="310" y="68" fill="#ff9a45" font-family="Switzer,Arial,sans-serif" font-size="15" font-weight="900" letter-spacing="4">AN ANDROID APP I MAKE</text>
+<text x="306" y="145" fill="#fff3e8" font-family="Switzer,Arial,sans-serif" font-size="68" font-weight="900">PageForge</text>
+<text x="310" y="190" fill="#e0cbbb" font-family="Switzer,Arial,sans-serif" font-size="22">turn pages into something you can actually work with.</text>
+<g transform="translate(310 225)"><rect width="102" height="36" rx="18" fill="#48230f" stroke="#ff8a32"/><text x="51" y="23" text-anchor="middle" fill="#ffc18b" font-family="Switzer,Arial,sans-serif" font-size="14" font-weight="800">CAPTURE</text><rect x="114" width="72" height="36" rx="18" fill="#48230f" stroke="#ff8a32"/><text x="150" y="23" text-anchor="middle" fill="#ffc18b" font-family="Switzer,Arial,sans-serif" font-size="14" font-weight="800">OCR</text><rect x="198" width="155" height="36" rx="18" fill="#48230f" stroke="#ff8a32"/><text x="275" y="23" text-anchor="middle" fill="#ffc18b" font-family="Switzer,Arial,sans-serif" font-size="14" font-weight="800">RECONSTRUCTION</text><rect x="365" width="76" height="36" rx="18" fill="#48230f" stroke="#ff8a32"/><text x="403" y="23" text-anchor="middle" fill="#ffc18b" font-family="Switzer,Arial,sans-serif" font-size="14" font-weight="800">PDF</text></g>
+<g transform="translate(1000 65)" opacity=".9"><circle cx="70" cy="70" r="62" fill="#ff7a1a" opacity=".1"/><circle cx="70" cy="70" r="46" fill="none" stroke="#ff8a32" stroke-width="2" stroke-dasharray="8 8"><animateTransform attributeName="transform" type="rotate" from="0 70 70" to="360 70 70" dur="24s" repeatCount="indefinite"/></circle><path d="M52 48h36v44H52zM60 59h20M60 69h20M60 79h14" fill="none" stroke="#ffad69" stroke-width="3" stroke-linecap="round"/></g>
+<path d="M280 285H1145" stroke="#ff8a32" stroke-opacity=".35"/><text x="310" y="310" fill="#ff9a45" font-family="Switzer,Arial,sans-serif" font-size="14" letter-spacing="2">BUILT FOR ANDROID · SOURCE + RELEASES BELOW</text>
+<rect x=".75" y=".75" width="1198.5" height="328.5" rx="19" fill="none" stroke="#ff9a45" stroke-opacity=".3"/>
 </svg>
