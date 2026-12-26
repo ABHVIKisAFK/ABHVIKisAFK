@@ -30,10 +30,10 @@ jobs:
 
           svg_path = Path("assets/wagwan.svg")
           svg = svg_path.read_text()
-          match = re.search(r"base64,([A-Za-z0-9+/=\\s]+)\\s*\\) format\\('opentype'\\)", svg)
+          match = re.search(r"base64,([A-Za-z0-9+/=\s]+)\s*\) format\('opentype'\)", svg)
           if not match:
               raise SystemExit("Embedded Switzer font data not found")
-          font_data = base64.b64decode(re.sub(r"\\s+", "", match.group(1)))
+          font_data = base64.b64decode(re.sub(r"\s+", "", match.group(1)))
           font = TTFont(BytesIO(font_data))
           cmap = font.getBestCmap()
           glyph_set = font.getGlyphSet()
