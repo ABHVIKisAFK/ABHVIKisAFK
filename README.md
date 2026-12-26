@@ -30,24 +30,34 @@
 
 ### premier league
 
-<a href="https://standingswidget.com/premier-league/">
-  <img src="https://img.shields.io/badge/OPEN_LIVE_PREMIER_LEAGUE_TABLE-6CABDD?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open live Premier League table">
-</a>
+<sub>2026–27 · all 20 clubs · standings snapshot checked 26 Dec 2026</sub>
 
-<br><br>
+| Pos | Club | P | W | D | L | GF | GA | GD | Pts |
+|:--:|:--|--:|--:|--:|--:|--:|--:|--:|--:|
+| 1 | Arsenal | 16 | 11 | 4 | 1 | 28 | 14 | +14 | **37** |
+| 2 | Manchester City | 16 | 9 | 4 | 3 | 32 | 21 | +11 | **31** |
+| 3 | Brighton & Hove Albion | 16 | 9 | 3 | 4 | 32 | 11 | +21 | **30** |
+| 4 | Liverpool | 16 | 8 | 5 | 3 | 23 | 16 | +7 | **29** |
+| 5 | Leeds United | 16 | 7 | 6 | 3 | 22 | 12 | +10 | **27** |
+| 6 | Brentford | 16 | 6 | 7 | 3 | 29 | 17 | +12 | **25** |
+| 7 | Aston Villa | 16 | 6 | 7 | 3 | 29 | 23 | +6 | **25** |
+| 8 | Newcastle United | 16 | 7 | 4 | 5 | 25 | 21 | +4 | **25** |
+| 9 | Hull City | 16 | 6 | 6 | 4 | 22 | 16 | +6 | **24** |
+| 10 | Chelsea | 16 | 7 | 2 | 7 | 30 | 29 | +1 | **23** |
+| 11 | Bournemouth | 16 | 6 | 5 | 5 | 22 | 22 | 0 | **23** |
+| 12 | Tottenham Hotspur | 16 | 5 | 5 | 6 | 17 | 17 | 0 | **20** |
+| 13 | Nottingham Forest | 16 | 4 | 6 | 6 | 17 | 21 | -4 | **18** |
+| 14 | Everton | 16 | 4 | 6 | 6 | 18 | 23 | -5 | **18** |
+| 15 | Coventry City | 16 | 5 | 1 | 10 | 17 | 34 | -17 | **16** |
+| 16 | Sunderland | 16 | 3 | 5 | 8 | 14 | 25 | -11 | **14** |
+| 17 | Fulham | 16 | 2 | 7 | 7 | 15 | 23 | -8 | **13** |
+| 18 | Crystal Palace | 16 | 3 | 3 | 10 | 22 | 38 | -16 | **12** |
+| 19 | Ipswich Town | 16 | 3 | 3 | 10 | 18 | 35 | -17 | **12** |
+| 20 | Manchester United | 16 | 2 | 5 | 9 | 21 | 35 | -14 | **11** |
 
-| Pos | Club | Pts |
-|:--:|:--|--:|
-| 1 | Arsenal | 37 |
-| 2 | Manchester City | 31 |
-| 3 | Brighton | 30 |
-| 4 | Liverpool | 29 |
-| 5 | Leeds United | 27 |
+<sub>P = played · GF = goals for · GA = goals against · GD = goal difference · Pts = points</sub>
 
-<sub>Top five snapshot · 26 Dec 2026. The link above opens the live, updating table.</sub>
-
-</div>
-
+[Open the live-updating Premier League standings](https://www.premierleagueschedule.org/premier-league-table)
 ---
 
 <div align="center">
